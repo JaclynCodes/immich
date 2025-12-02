@@ -111,7 +111,7 @@
     "typeorm": "^0.3.17",
     "ua-parser-js": "^2.0.0",
     "uuid": "^11.1.0",
-    "validator": "^13.12.0"
+    "validator": "^13.15.22"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.1.0",
